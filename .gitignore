@@ -1,0 +1,22 @@
+# Large case data files — not source code
+DCOPF_*/
+PlotECDF_*/
+PlotBoxPlots_*/
+PlotIterations_*/
+1_MDATA_22/
+1_MData_seq/*.m
+1_MData_seq/*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Julia compiled
+*.ji
+
+# Logs / debug output
+*.out
+debug_*.txt
+diag_*.txt
+diag_*.out
