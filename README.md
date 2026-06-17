@@ -1,4 +1,4 @@
-# DCOPF → ACPF Pipeline
+# PACR: Parameter-Optimized AC Power Flow Restoration for DCOPF
 
 DC-optimal power flow warm-start pipeline with custom AC power flow solvers and IFT-based parameter optimization.
 
